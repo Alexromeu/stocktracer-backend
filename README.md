@@ -15,6 +15,17 @@ This project focuses on a clean API layer, predictable request handling, and a s
 
 ---
 
+```text
+.
+├── src/
+│   ├── routes/          # API route definitions
+│   ├── controllers/     # Request handlers
+│   ├── services/        # External API calls and business logic
+│   ├── utils/           # Helpers (validation, formatting, etc.)
+│   └── server.js        # App entry point
+└── .env.example         # Environment variable template
+```
+
 ## Tech Stack
 
 - **Node.js**
