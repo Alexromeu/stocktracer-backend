@@ -15,6 +15,8 @@ This project focuses on a clean API layer, predictable request handling, and a s
 
 ---
 
+## Project Structure
+
 ```text
 .
 ├── src/
